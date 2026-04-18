@@ -1,0 +1,426 @@
+
+/*------------------------------------------
+        Landing overlay Start Here
+-------------------------------------------*/
+
+.overlay-landing{
+    .modal-content-inr{
+        .accordion{
+            margin: 36px 0;
+        }
+        .action{
+            margin: 0;
+        }
+    }
+}
+
+/*------------------------------------------
+        Landing overlay End Here
+-------------------------------------------*/
+
+/*------------------------------------------
+        Landing navbar Start Here
+-------------------------------------------*/
+
+.nav-landing{
+    padding: 32px 0;
+    .container-fluid{
+        .wrapper{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            .logo-otr{
+                .logo{
+                    width: 170px;
+                }
+            }
+            .menu-otr{
+                @include breakpoint($secreen-max-lg){
+                    display: none;
+                }
+                .menu-ul{
+                    display: flex;
+                    align-items: center;
+                    .menu-li{
+                        &:not(:last-child){
+                            margin-right: 40px;
+                        }
+                        .menu-a{
+                            color: $White-color;
+                            transition: .3s;
+                            &:hover{
+                                color: $Primary-color;
+                            }
+                        }
+                    }
+                }
+            }
+            .action-otr{
+                display: flex;
+                @include breakpoint($secreen-max-lg){
+                    display: none;
+                }
+            }
+            .burger-icon-otr{
+                display: none;
+                align-items: center;
+                justify-content: center;
+                width: 56px;
+                height: 56px;
+                border-radius: 100%;
+                background-color: $White-Bg-1;
+                cursor: pointer;
+                @include breakpoint($secreen-max-lg){
+                    display: flex;
+                }
+                @include breakpoint($secreen-xs){
+                    width: 40px;
+                    height: 40px;
+                }
+                .burger-icon{
+                    font-size: 24px;
+                    color: $White-color;
+                    @include breakpoint($secreen-xs){
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/*------------------------------------------
+        Landing navbar End Here
+-------------------------------------------*/
+
+/*------------------------------------------
+        Landing Hero Start Here
+-------------------------------------------*/
+
+.landing-Hero{
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(252.07deg, rgba(1, 156, 234, 0.050) 0%, rgba(255, 255, 255, 0.050) 100%);
+    &::before{
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-image: url(/assets/img/footer-bg-img.png);
+        top: 0;
+        left: 0;
+        opacity: .6;
+    }
+    .container-fluid{
+        .row-custom{
+            align-items: center;
+            position: relative;
+            padding: 96px 0 128px 0;
+            z-index: 2;
+            .col-content-otr{
+                .col-content-inr{
+                    .heading{
+                        color: $White-color;
+                        .text-color{
+                            color: $Primary-color;
+                        }
+                    }
+                    .heading2-otr{
+                        display: inline-flex;
+                        background-color: $Dark-bg;
+                        border-radius: 16px;
+                        margin: 40px 0 60px 0;
+                        .heading2{
+                            color: $White-color;
+                            padding: 12px 24px;
+                        }
+                    }
+                    .logo-otr{
+                        .logo-ul{
+                            display: flex;
+                            align-items: center;
+                            flex-wrap: wrap;
+                            .logo-li{
+                                @include breakpoint($secreen-xxs){
+                                    margin-top: 16px;
+                                }
+                                &:not(:last-child){
+                                    margin-right: 16px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            .col-img-otr{
+                .col-img-inr{
+                    @include breakpoint($secreen-max-md){
+                        padding-top: 72px;
+                    }
+                    .img{
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+    // .img{
+    //     position: absolute;
+    //     right: 0;
+    //     top: 0;
+    //     height: 100%;
+    //     z-index: 1;
+    //     @include breakpoint($secreen-max-xlg){
+    //         display: none;
+    //     }
+    //     @include breakpoint($secreen-max-md){
+    //         display: block;
+    //         position: relative;
+    //         margin-left: auto;
+    //         width: 100%;
+    //         margin-top: 72px;
+    //     }
+    // }
+    // .img-2{
+    //     display: none;
+    //     position: absolute;
+    //     right: 0;
+    //     top: 0;
+    //     height: 100%;
+    //     z-index: 1;
+    //     @include breakpoint($secreen-max-xlg){
+    //         display: block;
+    //     }
+    //     @include breakpoint($secreen-max-md){
+    //         display: none;
+    //     }
+    // }
+}
+
+/*------------------------------------------
+        Landing Hero End Here
+-------------------------------------------*/
+
+/*------------------------------------------
+        Home pages Start Here
+-------------------------------------------*/
+
+.home-link-main{
+    margin: 128px 0;
+    .container-fluid{
+        .wrapper{
+            margin-bottom: 72px;
+            .tab-otr{
+                display: flex;
+                align-items: center;
+                @include breakpoint($secreen-max-md){
+                    flex-direction: column;
+                    align-items: flex-start;
+                }
+                .heading{
+                    color: $White-color;
+                    margin-right: 24px;
+                    @include breakpoint($secreen-max-md){
+                        margin: 0 0 24px 0;
+                    }
+                }
+                .tab-inr{
+                    position: relative;
+                    .btn-drop{
+                        display: flex;
+                        align-items: center;
+                        background-color: $White-Bg-1;
+                        border: 2px solid $Primary-color;
+                        border-radius: 12px;
+                        padding: 6px 16px;
+                        cursor: pointer;
+                        .btn-drop-inr{
+                            color: $White-color;
+                        }
+                        .arrow-down{
+                            font-size: 18px;
+                            color: $White-color;
+                            margin: 0 0 0 8px;
+                        }
+                        .change-text{
+                            color: $White-color;
+                        }
+                    }
+                    .tabs-ul{
+                        position: absolute;
+                        left: 0;
+                        top: 80px;
+                        width: 200px;
+                        border-radius: 24px;
+                        background-color: $Primary-shade;
+                        padding: 16px 24px 20px 24px;
+                        opacity: 0;
+                        visibility: hidden;
+                        transition: .3s;
+                        z-index: 10;
+                        .tab-link{
+                            cursor: pointer;
+                            &:not(:last-child){
+                                margin-bottom: 12px;
+                            }
+                            .tab-p{
+                                color: $White-color;
+                            }
+                        }
+                        .active{
+                            .tab-p{
+                                color: $Primary-color;
+                            }
+                        }
+                    }
+                    .tab-drop-open{
+                        opacity: 1;
+                        visibility: visible;
+                        top: 50px;
+                    }
+                }
+            }
+        }
+        .row-custom-main{
+            .tab-content{
+                display: none;
+                opacity: 0;
+                animation: fadeIn 0.3s ease 1 forwards;
+                .row-custom-inr{
+                    justify-content: center;
+                    .col-linkk-otr{
+                        .col-linkk-inr{
+                            .img-otr{
+                                margin-bottom: 24px;
+                                border-radius: 30px;
+                                border: 10px solid $Primary-shade;
+                                overflow: hidden;
+                                .img-linkk{
+                                    width: 100%;
+                                }
+                            }
+                            .linkk-page{
+                                text-align: center;
+                                color: $White-color;
+                            }
+                        }
+                        .box-1,.box-2{
+                            margin-bottom: 30px;
+                        }
+                        .box-1,.box-2,.box-3,.box-4{
+                            @include breakpoint($secreen-max-md){
+                                margin-bottom: 30px;
+                            }
+                        }
+                    }
+                }
+                .row-custom-inr2{
+                    margin: 128px 0 0 0;
+                    justify-content: center;
+                    .wrapper{
+                        margin-bottom: 72px;
+                        .heading{
+                            color: $White-color;
+                        }
+                    }
+                    .col-linkk-otr{
+                        .col-linkk-inr{
+                            .img-otr{
+                                margin-bottom: 24px;
+                                border-radius: 30px;
+                                border: 10px solid $Primary-shade;
+                                overflow: hidden;
+                                .img-linkk{
+                                    width: 100%;
+                                }
+                            }
+                            .linkk-page{
+                                text-align: center;
+                                color: $White-color;
+                            }
+                        }
+                        .box-1,.box-2,.box-3,.box-4,.box-5,.box-6,.box-7,.box-8,.box-9,.box-10,.box-11,.box-12,.box-13,.box-14,.box-15,.box-16,.box-17,.box-18{
+                            margin-bottom: 30px;
+                        }
+                        .box-1,.box-2,.box-3,.box-4,.box-5,.box-6,.box-7,.box-8,.box-9,.box-10,.box-11,.box-12,.box-13,.box-14,.box-15,.box-16,.box-17,.box-18,.box-19{
+                            @include breakpoint($secreen-max-sm){
+                                margin-bottom: 30px;
+                            }
+                        }
+                    }
+                }
+            }
+            .active{
+                display: block;
+                opacity: 1;
+            }
+        }
+    }
+}
+
+/*------------------------------------------
+        Home pages End Here
+-------------------------------------------*/
+
+/*------------------------------------------
+        footer Start Here
+-------------------------------------------*/
+
+.footer-landing{
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(252.07deg, rgba(1, 156, 234, 0.050) 0%, rgba(255, 255, 255, 0.050) 100%);
+    &::before{
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-image: url(/assets/img/footer-bg-img.png);
+        top: 0;
+        left: 0;
+        opacity: .6;
+    }
+    .container-fluid{
+        .wrapper{
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 128px 0;
+            z-index: 2;
+            .heading{
+                color: $White-color;
+            }
+            .desc{
+                color: $Shade-1;
+                margin: 16px 0 40px 0;
+            }
+            .action-otr{
+                display: flex;
+            }
+        }
+    }
+}
+.copyright-landing{
+    padding: 32px 0;
+    .container-fluid{
+        .wrapper{
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            .copy-right{
+                color: $White-color;
+                .linkk{
+                    display: inline;
+                    color: $Primary-color;
+                }
+            }
+        }
+    }
+}
+
+/*------------------------------------------
+        footer End Here
+-------------------------------------------*/
